@@ -1,0 +1,52 @@
+1) command to download the data from msc-2026-kamal-vineeth/samples (without logging in)
+
+scp -P 2223 -r \
+msc-2026-vineeth@gpu.ridr.se:/disk/msc-2026-kamal-vineeth/samples \
+"/d/rise thesis (kamal)/data/"
+
+2) to list the folders present in msc-2026-kamal-vineeth (after logging in)
+
+ls -lh /disk/msc-2026-kamal-vineeth
+ 
+3) to list the folders present in /media/usb-disk-1
+ 
+ls -lh /media/usb-disk1
+
+4) to list the folders present in /media/usb-disk-2
+
+ls -lh /media/usb-disk2
+
+5) to see size of each folder present in /media/usb-disk1/
+
+du -sh /media/usb-disk1/*
+
+
+
+
+
+ssh msc-2026-vineeth@gpu.ridr.se -p 2223
+
+
+
+
+/disk/msc-2026-kamal-vineeth/
+├── samples/              ← curated subset (YOU DOWNLOADED THIS)
+└── sample_list.txt       ← index / metadata file
+
+
+/media/usb-disk2/
+├── Audio/                (12 TB)  ← raw archive
+├── Audio_0427_setup/     (72 GB)  ← specific recording setup
+└── lost+found/           (system, no access)
+
+
+/media/usb-disk1/
+├── Video2025/        (17 TB)  ← raw continuous sound recordings
+├── @eaDir/           (system metadata)
+├── @tmp/             (system temp)
+└── lost+found/       (system, no access)
+
+
+ 
+ 
+
